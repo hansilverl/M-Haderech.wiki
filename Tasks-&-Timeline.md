@@ -1,4 +1,4 @@
-# **<span style="text-decoration:underline;">Partitioning Main tasks</span>**
+##  **<span style="text-decoration:underline;">Partitioning Main tasks</span>**
 
 
 
@@ -40,9 +40,7 @@
 	<span style="text-decoration:underline;">Time Estimate:</span> 1 week
 
 
-
-    Table:
-
+## Task Dependency Chart:
 
 <table>
   <tr>
@@ -118,6 +116,6 @@
 </table>
 
 
-**Gantt chart**
+## **Gantt chart**
 ![Online Gantt 20240418](https://github.com/hansilverl/M-Haderech/assets/80597930/b4344aac-b0a3-4440-8beb-f03b51ca16c3)
 _Made on onlinegantt.com_
