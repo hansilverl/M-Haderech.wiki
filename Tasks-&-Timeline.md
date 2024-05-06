@@ -29,7 +29,7 @@
 
 
 
-5. ** Front-End Development:** The visual and interactive components of the platform will need to be designed and implemented. This includes the layout for the different types of users (admins, registered users, and guests), forms for questionnaires, registration and login interfaces, and responsive design for accessibility on various devices.
+5. **Front-End Development:** The visual and interactive components of the platform will need to be designed and implemented. This includes the layout for the different types of users (admins, registered users, and guests), forms for questionnaires, registration and login interfaces, and responsive design for accessibility on various devices.
 
     <span style="text-decoration:underline;">Time Estimate:</span> 2-3 weeks
 
