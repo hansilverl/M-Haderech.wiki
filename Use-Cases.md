@@ -1,35 +1,8 @@
 ## Use Case Template
 
-**Name:** Manage Event Popups
+# UML
 
-**Brief Description:**  
-This function allows an admin to manage popups on the homepage that display images relating to events or announcements. These popups are intended to catch the user's attention for current or upcoming events.
-
-**Actors:**  
-Admin
-
-**Preconditions:**  
-The admin must be authenticated and have access to the popup management interface.
-
-**Basic Flow:**
-1. Admin navigates to the popup management page on the admin panel.
-2. Admin chooses to upload, remove, or edit an event popup.
-3. Admin confirms the action taken and receives appropriate confirmation.
-
-**Alternate Flows:**  
-Not applicable.
-
-**Exception Flows:**
-- If an unsupported file type is uploaded, an error message is displayed.
-- If a server error occurs during upload, an error message is displayed.
-
-**Post Conditions:**  
-The popup is correctly displayed or removed from the homepage as per admin’s actions
-
-**Special Requirements:**  
-All uploaded images should be in .PNG or .JPG format and meet size and resolution criteria.
-
----
+![UML](https://github.com/hansilverl/M-Haderech/assets/80597930/853118cb-1df5-48f8-805c-5f700bdeacb8)
 
 **Name:** Make a donation
 
