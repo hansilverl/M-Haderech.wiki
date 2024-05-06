@@ -1,5 +1,5 @@
 * [Home](https://github.com/hansilverl/M-Haderech/wiki)
-* [Use Cases](https://github.com/hansilverl/M-Haderech/wiki/Use-Cases)
+   * [Use Cases](https://github.com/hansilverl/M-Haderech/wiki/Use-Cases)
    * [UML](https://github.com/hansilverl/M-Haderech/wiki/Use-Cases#uml)
    * [Use Case Templates](https://github.com/hansilverl/M-Haderech/wiki/Use-Cases#use-case-templates)
 * [Functional Non‐functional requirements](https://github.com/hansilverl/M-Haderech/wiki/Functional-Non%E2%80%90functional-requirements)
