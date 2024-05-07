@@ -35,40 +35,40 @@
   The donation page must be secure.
 
 
----
+***
 
 
 **Name:** Fill Questionnaire
 
-**Brief Description:**  
-Actors complete a questionnaire assessing the impact of symptoms (a Hebrew version of this) and can save their scores if registered.
+* **Brief Description:**  
+  Actors complete a questionnaire assessing the impact of symptoms (a Hebrew version of this) and can save their scores if registered.
 
-**Actors:**  
-Guest, User
+* **Actors:**  
+  Guest, User
 
-**Preconditions:**  
-Guests can access the questionnaire; users must be logged in to save results.
+* **Preconditions:**  
+  Guests can access the questionnaire; users must be logged in to save results.
 
-**Basic Flow:**  
-Actor completes and submits the questionnaire.
-System calculates and presents the score.
-Users are given an option to save the results.
+* **Basic Flow:**  
+  Actor completes and submits the questionnaire.
+  System calculates and presents the score.
+  Users are given an option to save the results.
 
-**Alternate Flows:**  
-If a registered user is not logged in, prompt to log in/register to save results after scoring.
-If a user chooses not to save their results, the results are discarded after being shown.
+* **Alternate Flows:**  
+  If a registered user is not logged in, prompt to log in/register to save results after scoring.
+  If a user chooses not to save their results, the results are discarded after being shown.
 
-**Exception Flows:**  
-Invalid responses prompt correction.
-A technical issue during score calculation displays an error.
+* **Exception Flows:**  
+  Invalid responses prompt correction.
+  A technical issue during score calculation displays an error.
 
-**Post Conditions:**  
-Score is presented and optionally saved to the user's account.
+* **Post Conditions:**  
+  Score is presented and optionally saved to the user's account.
 
-**Special Requirements:**  
-The questionnaire must be accessible on various devices - should properly adjust to different screen sizes, and ensure user data security.
+* **Special Requirements:**  
+  The questionnaire must be accessible on various devices - should properly adjust to different screen sizes, and ensure user data security.
 
----
+***
 
 **Name:** Login
 
