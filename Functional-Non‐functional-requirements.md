@@ -27,7 +27,7 @@
 
 1. **Security:**
     * Compliance with PCI standards for donation processing.
-    * Secure password reset mechanism.
+    * Secure password reset mechanism (confirmation email).
     * Proper handling of donor information in compliance with data protection laws.
     * Secure authentication mechanism for admin and users to access different functionalities based on their roles.
     * Secure processing of financial transactions through an API.
