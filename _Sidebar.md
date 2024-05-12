@@ -1,3 +1,9 @@
+<details>
+  <summary><a href="https://github.com/hansilverl/M-Haderech/wiki">Use Cases</a></summary>
+   - [UML](https://github.com/hansilverl/M-Haderech/wiki/Use-Cases#uml)
+   - [Use Case Templates](https://github.com/hansilverl/M-Haderech/wiki/Use-Cases#use-case-templates)
+</details>
+
 * [Em Haderech](https://github.com/hansilverl/M-Haderech/wiki)
 * [Use Cases](https://github.com/hansilverl/M-Haderech/wiki/Use-Cases)
    * [UML](https://github.com/hansilverl/M-Haderech/wiki/Use-Cases#uml)
