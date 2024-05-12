@@ -3,6 +3,6 @@
 <details>
 <summary><a href="Use-Cases">Use Cases</a></summary>
 
-- [Subtopic 1](Use-Cases/UML)
+- [UML](Use-Cases#uml)
 
 </details>
