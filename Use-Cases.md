@@ -5,7 +5,7 @@
 
 
 
-**Name:** Make a donation
+**Name:** Donate
 
 * **Brief Description:**  
   Guests and users can make donations to the organization via the website.
