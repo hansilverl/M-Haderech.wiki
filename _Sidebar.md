@@ -1,4 +1,4 @@
-## [Em Haderech](Home.md)
+## [Em Haderech](Home)
 
 <details>
 <summary><a href="Use-Cases">Use Cases</a></summary>
