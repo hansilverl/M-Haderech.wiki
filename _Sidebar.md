@@ -1,6 +1,14 @@
 
 # [Em Haderech](Home)
 
+<details>
+<summary> <a href="Use-Cases">Use Cases</a> </summary>
+<ul>
+<li> [UML](Use-Cases#uml) </li>
+<li> [Use Case Templates](Use-Cases#use-case-templates) </li>
+</ul>
+</details>
+
 <strong>  [Use Cases](https://github.com/hansilverl/M-Haderech/wiki/Use-Cases)</strong>
 
    * [UML](https://github.com/hansilverl/M-Haderech/wiki/Use-Cases#uml)
