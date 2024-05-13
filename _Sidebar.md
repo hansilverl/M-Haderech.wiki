@@ -10,10 +10,20 @@
 </details>
 
 #
-
 <details>
 <summary> <strong> <a href="Functional-Non%E2%80%90functional-requirements">Functional Non‐functional requirements</a> </strong></summary>
 
 &nbsp;&nbsp;&nbsp;&nbsp;[Functional Requirements](Functional-Non%E2%80%90functional-requirements#functional-requirements)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Non-Functional Requirements](Functional-Non%E2%80%90functional-requirements#non-functional-requirements)<br>
 </details>
+
+#
+
+<details>
+<summary> <strong> <a href="Tasks-&-Timeline">Tasks & Timeline</a> </strong></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;[Task Partition](Tasks-&-Timeline#partitioning-main-tasks)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Task Dependency Chart](Tasks-&-Timeline#task-dependency-chart)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Gantt Chart](Tasks-&-Timeline#gantt-chart)<br>
+</details>
+#
