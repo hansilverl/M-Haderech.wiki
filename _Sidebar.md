@@ -11,6 +11,7 @@
 </details>
 
 #
+<br>
 <details>
 <summary> <strong> <a href="Functional-Non%E2%80%90functional-requirements">Functional Non‐functional requirements</a> </strong></summary>
 
@@ -19,7 +20,7 @@
 </details>
 
 #
-
+<br>
 <details>
 <summary> <strong> <a href="Tasks-&-Timeline">Tasks & Timeline</a> </strong></summary>
 
