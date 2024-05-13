@@ -1,6 +1,6 @@
 # UML
 
-![UML](https://github.com/hansilverl/M-Haderech/assets/80597930/11beeaed-d97a-46c7-a95f-0245edbdce92)
+![UML](https://github.com/hansilverl/M-Haderech/assets/80597930/923a72ac-7563-443e-b47c-c128d9af81f2)
 ## Use Case Templates
 
 
