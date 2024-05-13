@@ -1,5 +1,6 @@
 
 # [Em Haderech](Home)
+<br>
 
 <details>
 <summary> <strong> <a href="Use-Cases">Use Cases</a> </strong></summary>
@@ -26,4 +27,4 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Task Dependency Chart](Tasks-&-Timeline#task-dependency-chart)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Gantt Chart](Tasks-&-Timeline#gantt-chart)<br>
 </details>
-#
+
