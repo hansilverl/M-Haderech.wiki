@@ -32,18 +32,13 @@
     * Secure authentication mechanism for admin and users to access different functionalities based on their roles.
     * Secure processing of financial transactions through an API.
 2. **Usability:**
-    * Minimal interfaces for managing content, questionnaires, and viewing histories.
-    * Responsive scaling on chrome on mobile and computer screens.
-3. **Reliability:**
-    * Error handling mechanisms to display appropriate messages for unsupported file types, server errors, and processing errors.
-    * Stable website - aim for minimal downtime.
-4. **Performance:**
+    * Minimal interfaces - every page should be reachable in a maximum of four clicks.
+    * Responsive web page scaling on chrome on mobile and computer screens.
+3. **Performance:**
     * 2s questionnaire loading.
     * 3s response time
-5. **Maintainability:**
+4. **Maintainability:**
     * Organization will be able to independently maintain the site, once the dev team is off the project.
     * Well-documented codebase for ease of maintenance and upgrades.
-6. **Compliance:**
+5. **Compliance:**
     * Data privacy compliance for user and donor data management.
-7. **Scalability:**
-    * Ability to handle a growing amount of work or the potential to enlarge to accommodate that growth.
