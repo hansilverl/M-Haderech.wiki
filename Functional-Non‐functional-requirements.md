@@ -8,7 +8,7 @@
     * Facilities for guests and users to make donations.
     * Admin interface to view, manage, and generate reports on donations.
 3. **Content Management:**
-    * Admin capabilities to manage event popups, posts, and users.
+    * Admin capabilities to manage posts and users.
     * Creation, modification, and removal of content in real-time.
 4. **Questionnaire Management:**
     * Users and guests can fill out questionnaires.
@@ -38,7 +38,7 @@
     * 2s questionnaire loading.
     * 3s response time
 4. **Maintainability:**
-    * Organization will be able to independently maintain the site, once the dev team is off the project.
+    * Organization will be able to independently edit/remove/add content to the site, once the dev team is off the project.
     * Well-documented codebase for ease of maintenance and upgrades.
 5. **Compliance:**
     * Data privacy compliance for user and donor data management.
