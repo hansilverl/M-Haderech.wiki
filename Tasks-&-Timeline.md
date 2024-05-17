@@ -129,7 +129,7 @@
 
 ## **Dependency diagram & Critical Path**
 ![Dependency diagram](https://github.com/hansilverl/M-Haderech/assets/80597930/f4404bbe-4997-4112-a923-5ff72ada5082)
-
+_The critical path is denoted by the red arrows_
 
 ## **Gantt chart**
 ![Online Gantt 20240418](https://github.com/hansilverl/M-Haderech/assets/80597930/b4344aac-b0a3-4440-8beb-f03b51ca16c3)
