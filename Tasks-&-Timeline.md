@@ -54,66 +54,81 @@
    </td>
   </tr>
   <tr>
-   <td>1
+   <td>A
    </td>
    <td>Database Design & Integration
    </td>
-   <td>3-4 weeks
+   <td>2-3 weeks
    </td>
    <td>N/A
    </td>
   </tr>
   <tr>
-   <td>2
+   <td>B
    </td>
    <td>User Management & Authentication
    </td>
-   <td>2 weeks
+   <td>1 weeks
    </td>
-   <td>1
+   <td>A
    </td>
   </tr>
   <tr>
-   <td>3
+   <td>C
    </td>
    <td>Admin interface - Content Management System (CMS)
    </td>
-   <td>3-4 weeks
+   <td>2 weeks
    </td>
-   <td>1,2
+   <td>A, B 
    </td>
   </tr>
   <tr>
-   <td>4
+   <td>D
    </td>
    <td>Questionnaire Management
    </td>
    <td>1 week
    </td>
-   <td>1,2
+   <td>A, B
    </td>
   </tr>
   <tr>
-   <td>5
+   <td>E
    </td>
    <td> Front-End Development
    </td>
    <td>2-3 weeks
    </td>
-   <td>1,2,3
+   <td>A, B, C
    </td>
   </tr>
   <tr>
-   <td>6
+   <td>F
    </td>
    <td>Donation Handling
    </td>
    <td>1 week
    </td>
-   <td>1
+   <td>A, E
+   </td>
+  </tr>
+  <tr>
+   <td>G
+   </td>
+   <td>Testing
+   </td>
+   <td>1 week
+   </td>
+   <td>F, D
    </td>
   </tr>
 </table>
+
+
+
+## **Dependency diagram & Critical Path**
+![Dependency diagram](https://github.com/hansilverl/M-Haderech/assets/80597930/f4404bbe-4997-4112-a923-5ff72ada5082)
 
 
 ## **Gantt chart**
