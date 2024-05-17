@@ -24,7 +24,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;[Task Partition](Tasks-&-Timeline#partitioning-main-tasks)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Task Dependency Chart](Tasks-&-Timeline#task-dependency-chart)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[Dependency diagram & Critical Path](Tasks-&-Timeline#Dependency-diagram-&-Critical-Path)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Dependency diagram & Critical Path](Tasks-&-Timeline#dependency-diagram--critical-path)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Gantt Chart](Tasks-&-Timeline#gantt-chart)<br>
 </details>
 
