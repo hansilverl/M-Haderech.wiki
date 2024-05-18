@@ -38,7 +38,7 @@
 
 7. **Testing:** This critical phase involves rigorous testing of all the components developed. It includes unit testing, integration testing, system testing, and user acceptance testing (UAT). This phase ensures that all functionalities work as intended and meet the quality standards before the final deployment.
 
-    <span style="text-decoration:underline;">Time Estimate:</span> 2 weeks
+    <span style="text-decoration:underline;">Time Estimate:</span> 1 week
 
     <span style="text-decoration:underline;">Explanation:</span> Allocate sufficient time for comprehensive testing to identify and fix bugs or issues that may arise. This phase will involve automated and manual testing methods to cover all aspects of the application. Given the complexity of integrating various components like database interactions, user management, front-end interfaces, and payment processing, thorough testing is crucial to ensure the reliability and robustness of the platform. Testing will start during the other development phases.
 
