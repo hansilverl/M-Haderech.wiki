@@ -82,7 +82,7 @@
    </td>
    <td>Admin interface - Content Management System (CMS)
    </td>
-   <td>1 weeks
+   <td>2 weeks
    </td>
    <td>A, B 
    </td>
