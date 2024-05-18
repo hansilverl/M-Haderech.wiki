@@ -136,5 +136,5 @@
 _The critical path is denoted by the red arrows_
 
 ## **Gantt chart**
-![Online Gantt 20240418](https://github.com/hansilverl/M-Haderech/assets/80597930/cb4c011f-7f43-4e45-b62f-f2da7671f383)
+![Online Gantt](https://github.com/hansilverl/M-Haderech/assets/80597930/26702887-2e73-43f3-b917-0ee9f3723253)
 _Made on onlinegantt.com_
