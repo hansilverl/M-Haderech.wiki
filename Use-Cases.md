@@ -17,15 +17,15 @@
 
 * The actor has internet access and the donation functionality is operational.
 
-**Basic Flow**:
-
+**Basic Flow:**
 
 
 1. Actor selects “Donate” on the website and chooses an amount.
 2. Actor enters payment details and confirms the donation.
 3. System processes the payment and confirms the transaction.
 
-**Alternate Flows:** N/A
+**Alternate Flows:** 
+N/A
 
 **Exception Flows:**
 
@@ -46,7 +46,7 @@
 
 * The donation page must be secure and comply with PCI standards (a set of security standards for businesses that process, store or transmit credit card information).
 
-
+----
 
 **Name:** Fill Questionnaire
 
@@ -93,6 +93,8 @@
 
 
 * The questionnaire must be accessible on various devices - should properly adjust to different screen sizes.
+
+----
 
 **Name:** Login
 
@@ -178,7 +180,8 @@
 
 * Users view their questionnaire history without changes to the data.
 
-**Special Requirements:** N/A
+**Special Requirements:** 
+N/A
 
 **Name:** Generate donation reports
 
@@ -203,7 +206,8 @@
 5. System processes the selected donation data and generates a comprehensive report.
 6. Admin has the option to export the reports to excel.
 
-**Alternate Flows: **N/A
+**Alternate Flows:**
+N/A
 
 **Exception Flows:**
 
@@ -242,7 +246,8 @@
 2. Admin selects an option: edit or delete a user account.
 3. Admin performs the selected action and receives a confirmation of the completion.
 
-**Alternate Flows:** N/A
+**Alternate Flows:** 
+N/A
 
 **Exception Flows:**
 
@@ -257,7 +262,7 @@
 * Upon successful edit, the user account privileges are updated.
 * Upon successful deletion, the user account is removed from the system.
 
-
+----
 
 **Name:** Manage Posts
 
@@ -275,7 +280,8 @@
 
 3. Admin performs the action and receives a confirmation of completion.
 
-**Alternate Flows:** N/A
+**Alternate Flows:** 
+N/A
 
 **Exception Flows:**
 
@@ -296,7 +302,7 @@
 
 * The system should support multimedia content uploads and ensure proper display across different devices.
 
-
+----
 
 **Name:** Register (Sign Up)
 
@@ -315,7 +321,8 @@
 3. Guest submits the form.
 4. The system creates the new account and confirms account creation to the guest.
 
-**Alternate Flows:** N/A
+**Alternate Flows:** 
+N/A
 
 **Exception Flows:**
 
@@ -328,9 +335,11 @@
 
 Upon successful registration, the guest's account is active, and they can log in and use the website features.
 
-**Special Requirements: **N/A
+**Special Requirements:**
+N/A
 
 
+----
 
 **Name:** Reset Password
 
@@ -349,7 +358,6 @@ Upon successful registration, the guest's account is active, and they can log in
 3. User follows the link and sets a new password, confirming the change.
 
 **Alternate Flows:** 
-
 
 
 * User can request password reset on login screen if logged out:
@@ -377,6 +385,7 @@ Upon successful password reset, the user can log in with the new password.
 * The system must ensure the password reset process is secure.
 
 
+----
 
 **Name:** Manage Questionnaires
 
@@ -397,7 +406,8 @@ Upon successful password reset, the user can log in with the new password.
 5. If deleting, the admin confirms the removal of the questionnaire.
 6. The system updates to reflect the changes made by the admin and confirms the completion of the action.
 
-**Alternate Flows:** N/A
+**Alternate Flows:** 
+N/A
 
 **Exception Flows:**
 
@@ -444,7 +454,8 @@ Upon successful password reset, the user can log in with the new password.
 5. System processes the selected data and generates comprehensive statistical reports.
 6. Admin has the option to export the statistical reports to excel for further analysis or sharing.
 
-**Alternate Flows: **N/A
+**Alternate Flows:**
+N/A
 
 **Exception Flows:**
 
