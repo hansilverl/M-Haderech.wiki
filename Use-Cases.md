@@ -112,8 +112,8 @@ N/A
 
 
 
-1. 1. Actor submits login credentials
-2. 2. System validates and grants access.
+1. Actor submits login credentials
+2. System validates and grants access.
 
 **Alternate Flows:**
 
