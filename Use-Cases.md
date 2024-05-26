@@ -344,9 +344,9 @@ Upon successful registration, the guest's account is active, and they can log in
 
 
 
-1. 1. User requests a password reset from user settings.
-2. 2. User receives a password reset link via email.
-3. 3. User follows the link and sets a new password, confirming the change.
+1. User requests a password reset from user settings.
+2. User receives a password reset link via email.
+3. User follows the link and sets a new password, confirming the change.
 
 **Alternate Flows:** 
 
@@ -354,9 +354,9 @@ Upon successful registration, the guest's account is active, and they can log in
 
 * User can request password reset on login screen if logged out:
 
-        1. User clicks “Reset password” 
-2. User receives a password reset link via email. 
-3. User follows the link and sets a new password, confirming the change.
+  1. User clicks “Reset password” 
+  2. User receives a password reset link via email. 
+  3. User follows the link and sets a new password, confirming the change.
 
 
 **Exception Flows:**
@@ -409,7 +409,6 @@ Upon successful password reset, the user can log in with the new password.
 **Post Conditions:**
 
 
-
 * Upon successful creation or editing, the new or updated questionnaire is available for users to fill out.
 * Upon successful deletion, the questionnaire is no longer available to users and is removed from the system.
 
@@ -440,10 +439,10 @@ Upon successful password reset, the user can log in with the new password.
 
 1. Admin logs in to the system with administrative credentials.
 2. Admin navigates to the "Statistical Analysis" section within the admin dashboard.
-7. Admin selects the option to generate statistical reports for questionnaires.
-8. Admin configures the parameters for the statistical analysis, such as date range, response metrics, and other relevant criteria.
-9. System processes the selected data and generates comprehensive statistical reports.
-10. Admin has the option to export the statistical reports to excel for further analysis or sharing.
+3. Admin selects the option to generate statistical reports for questionnaires.
+4. Admin configures the parameters for the statistical analysis, such as date range, response metrics, and other relevant criteria.
+5. System processes the selected data and generates comprehensive statistical reports.
+6. Admin has the option to export the statistical reports to excel for further analysis or sharing.
 
 **Alternate Flows: **N/A
 
