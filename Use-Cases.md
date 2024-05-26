@@ -140,7 +140,7 @@ N/A
 
 * Secure transmission and storage of credentials are essential.
 
-
+----
 
 **Name:** View Questionnaire History
 
@@ -183,6 +183,7 @@ N/A
 **Special Requirements:** 
 N/A
 
+----
 **Name:** Generate donation reports
 
 **Brief Description:** Admins can manage donation records and generate reports.
@@ -229,7 +230,7 @@ N/A
 * Sorting and filtering functionality.
 
 
-
+----
 **Name:** Manage Users
 
 **Brief Description:** This use case allows an admin to manage the user accounts, including deleting accounts or changing access privileges.
@@ -428,7 +429,7 @@ N/A
 
 * The system should validate the input to ensure that all questions are complete and meet any defined criteria (e.g., mandatory fields, character limits).
 
-
+----
 
 **Name:** Generate statistical reports
 
