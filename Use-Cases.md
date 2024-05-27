@@ -90,8 +90,7 @@ N/A
 2. System validates and grants access.
 
 **Alternate Flows:**
-
-- If the actor enters an incorrect username or password, the system displays an error message, and the actor can attempt to login again.
+N/A
 
 **Exception Flows:**
 
