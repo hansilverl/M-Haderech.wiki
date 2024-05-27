@@ -124,7 +124,7 @@ N/A
 
 **Alternate Flows:**
 
-- If the user has no saved questionnaire history, the system displays a message indicating that there are no results to view, along with a suggestion to complete a questionnaire.
+N/A
 
 **Exception Flows:**
 
@@ -287,7 +287,7 @@ N/A
 
 **Alternate Flows:**
 
-- User can request password reset on login screen if logged out:
+- User can request password reset on login screen when logged out:
 
   1. User clicks “Reset password”
   2. User receives a password reset link via email.
