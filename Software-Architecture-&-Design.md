@@ -1,4 +1,4 @@
-This section outlines the architectural design and layered structure of the web application, providing an overview of the components and their interactions. The architecture follows a modular approach, separating concerns into distinct layers for improved maintainability, scalability, and flexibility.
+This section outlines the architectural design and layered structure of the web application, providing an overview of the components and their interactions.
 
 # Architecture
 
@@ -27,4 +27,32 @@ This section outlines the architectural design and layered structure of the web 
 
   The Database Layer is responsible for persisting and retrieving data for the application. In this architecture, Firebase is utilized as the database solution. This layer interacts with the Service Layer to store and retrieve data as required by the various application functionalities, such as user accounts, questionnaire responses, donation records, and content management data.
 
-  The layered architecture promotes separation of concerns, enhancing code organization, maintainability, and testability. Each layer has a well-defined responsibility, and changes within one layer have minimal impact on the others, facilitating future modifications and enhancements. Additionally, this architecture supports scalability, as individual layers can be scaled independently based on resource demands or performance requirements.
+# Database Design
+
+![Design](https://github.com/hansilverl/M-Haderech/assets/80597930/2535ee05-4e59-41c9-8b3d-f5a5c3cb9dbc)
+
+The database design follows a structured approach to store and manage the application's data efficiently. The database is implemented using Firebase, a NoSQL document-based database service.
+
+- ### Users Collection
+
+  The `users` collection stores user account information, including email, hashed password, name, role (admin or user), and the account creation timestamp. Each user document is identified by a unique `user_id`.
+
+- ### Donations Collection
+
+  The `donations` collection keeps track of donation records made. Each donation document includes a unique `donation_id`, the donation amount, and the timestamp of the donation.
+
+- ### Posts Collection
+
+  The `posts` collection stores website content and information posts created by admins. Each post document contains a unique `post_id`, title, content, `author_id` (referencing the `users` collection for the author), and timestamps for creation and last update.
+
+- ### User Questionnaire History (Subcollection)
+
+  The `user_questionnaire_history` is a subcollection nested under each user document in the `users` collection. It stores the history of questionnaires filled out by the user. Each document in this subcollection represents an instance of a completed questionnaire and includes a unique `history_id`, the `questionnaire_id` (referencing the `questionnaires` collection), the calculated score, and the timestamp when the questionnaire was filled out.
+
+- ### Questionnaires Collection
+
+  The `questionnaires` collection contains the questionnaire data. If there is only one questionnaire, it will be stored as a single document. Each questionnaire document includes a unique `questionnaire_id` (or a fixed ID like `default_questionnaire`), a title, an array of questions (each question object contains properties like `question_id`, `question_text`, `question_type`, etc.), and a timestamp for the last update.
+
+- ### Questionnaire Responses Collection
+
+  The `questionnaire_responses` collection stores user responses to the questionnaires. Each document represents a user's response and includes a unique `response_id`, the `user_id` (referencing the `users` collection), the `questionnaire_id`, an array of responses (each response object contains the `question_id` and the user's answer), the calculated score, and the timestamp of the response submission.
