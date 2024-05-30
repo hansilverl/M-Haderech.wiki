@@ -1,6 +1,6 @@
 This section outlines the architectural design and layered structure of the web application, providing an overview of the components and their interactions.
 
-# Architecture
+## Architecture
 
 <img width="991" alt="Archtichture" src="https://github.com/hansilverl/M-Haderech/assets/80597930/e50a6fdc-8a8b-42eb-99e1-bd117f63d711">
 
@@ -27,9 +27,9 @@ This section outlines the architectural design and layered structure of the web 
 
   The Database Layer is responsible for persisting and retrieving data for the application. In this architecture, Firebase is utilized as the database solution. This layer interacts with the Service Layer to store and retrieve data as required by the various application functionalities, such as user accounts, questionnaire responses, donation records, and content management data.
 
-# Database Design
+## Database Design
 
-![Design](https://github.com/hansilverl/M-Haderech/assets/80597930/2535ee05-4e59-41c9-8b3d-f5a5c3cb9dbc)
+<img width="991" alt="SW-Design" src="https://github.com/hansilverl/M-Haderech/assets/80597930/6d8e43e0-c53a-41db-852d-b923e9ad0940">
 
 The database design follows a structured approach to store and manage the application's data efficiently. The database is implemented using Firebase, a NoSQL document-based database service.
 
