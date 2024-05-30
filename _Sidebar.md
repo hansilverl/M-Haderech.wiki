@@ -37,7 +37,9 @@
 #
 
 <details>
-<summary> <strong> <a href="Software Architecture & Design"> Architecture & Design
+<summary> <strong> <a href="Software Architecture & Design"> Architecture & Design</summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;[Architecture](Software-Architecture-&-Design#Architecture)<br>
 
 </details>
 
