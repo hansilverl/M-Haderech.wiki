@@ -31,7 +31,7 @@ This section outlines the architectural design and layered structure of the web 
 
 <img width="991" alt="SW-Design" src="https://github.com/hansilverl/M-Haderech/assets/80597930/6d8e43e0-c53a-41db-852d-b923e9ad0940">
 
-The database design follows a structured approach to store and manage the application's data efficiently. The database is implemented using Firebase, a NoSQL document-based database service.
+The database is implemented using Firebase, a NoSQL document-based database service.
 
 - ### Users Collection
 
