@@ -10,7 +10,7 @@ This section outlines the architectural design and layered structure of the web 
 
 - ### Access Layer
 
-  The Access Layer acts as an intermediary between the Client Layer and the Service Layer. It handles the communication between the client-side components and the application's core functionality. This layer is responsible for routing requests, enforcing access controls, and ensuring secure data transmission.
+  The Access Layer acts as an intermediary between the Client Layer and the Service Layer. It handles the communication between the client-side components and the application's core functionality. This layer is responsible for routing requests, enforcing access controls, and ensuring secure data transmission. Only supporting Chrome and Edge - two similar chromium based browsers.
 
 - ### Service Layer
 
